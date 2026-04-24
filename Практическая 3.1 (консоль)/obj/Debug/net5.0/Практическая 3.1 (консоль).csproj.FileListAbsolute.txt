@@ -1,0 +1,16 @@
+C:\Users\305-2\Desktop\Практическая 3.1 (консоль)\bin\Debug\net5.0\Практическая 3.1 (консоль).exe
+C:\Users\305-2\Desktop\Практическая 3.1 (консоль)\bin\Debug\net5.0\Практическая 3.1 (консоль).deps.json
+C:\Users\305-2\Desktop\Практическая 3.1 (консоль)\bin\Debug\net5.0\Практическая 3.1 (консоль).runtimeconfig.json
+C:\Users\305-2\Desktop\Практическая 3.1 (консоль)\bin\Debug\net5.0\Практическая 3.1 (консоль).runtimeconfig.dev.json
+C:\Users\305-2\Desktop\Практическая 3.1 (консоль)\bin\Debug\net5.0\Практическая 3.1 (консоль).dll
+C:\Users\305-2\Desktop\Практическая 3.1 (консоль)\bin\Debug\net5.0\ref\Практическая 3.1 (консоль).dll
+C:\Users\305-2\Desktop\Практическая 3.1 (консоль)\bin\Debug\net5.0\Практическая 3.1 (консоль).pdb
+C:\Users\305-2\Desktop\Практическая 3.1 (консоль)\obj\Debug\net5.0\Практическая 3.1 (консоль).csproj.AssemblyReference.cache
+C:\Users\305-2\Desktop\Практическая 3.1 (консоль)\obj\Debug\net5.0\Практическая 3.1 (консоль).GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\305-2\Desktop\Практическая 3.1 (консоль)\obj\Debug\net5.0\Практическая 3.1 (консоль).AssemblyInfoInputs.cache
+C:\Users\305-2\Desktop\Практическая 3.1 (консоль)\obj\Debug\net5.0\Практическая 3.1 (консоль).AssemblyInfo.cs
+C:\Users\305-2\Desktop\Практическая 3.1 (консоль)\obj\Debug\net5.0\Практическая 3.1 (консоль).csproj.CoreCompileInputs.cache
+C:\Users\305-2\Desktop\Практическая 3.1 (консоль)\obj\Debug\net5.0\Практическая 3.1 (консоль).dll
+C:\Users\305-2\Desktop\Практическая 3.1 (консоль)\obj\Debug\net5.0\ref\Практическая 3.1 (консоль).dll
+C:\Users\305-2\Desktop\Практическая 3.1 (консоль)\obj\Debug\net5.0\Практическая 3.1 (консоль).pdb
+C:\Users\305-2\Desktop\Практическая 3.1 (консоль)\obj\Debug\net5.0\Практическая 3.1 (консоль).genruntimeconfig.cache
