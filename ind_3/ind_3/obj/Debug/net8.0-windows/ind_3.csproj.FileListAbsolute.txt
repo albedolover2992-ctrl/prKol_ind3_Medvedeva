@@ -1,0 +1,16 @@
+C:\Users\tanus\OneDrive\Desktop\Мирошниченко (Visual Studio)\ind_3\ind_3\obj\Debug\net8.0-windows\ind_3.Form1.resources
+C:\Users\tanus\OneDrive\Desktop\Мирошниченко (Visual Studio)\ind_3\ind_3\obj\Debug\net8.0-windows\ind_3.csproj.GenerateResource.cache
+C:\Users\tanus\OneDrive\Desktop\Мирошниченко (Visual Studio)\ind_3\ind_3\obj\Debug\net8.0-windows\ind_3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tanus\OneDrive\Desktop\Мирошниченко (Visual Studio)\ind_3\ind_3\obj\Debug\net8.0-windows\ind_3.AssemblyInfoInputs.cache
+C:\Users\tanus\OneDrive\Desktop\Мирошниченко (Visual Studio)\ind_3\ind_3\obj\Debug\net8.0-windows\ind_3.AssemblyInfo.cs
+C:\Users\tanus\OneDrive\Desktop\Мирошниченко (Visual Studio)\ind_3\ind_3\obj\Debug\net8.0-windows\ind_3.csproj.CoreCompileInputs.cache
+C:\Users\tanus\OneDrive\Desktop\Мирошниченко (Visual Studio)\ind_3\ind_3\bin\Debug\net8.0-windows\ind_3.exe
+C:\Users\tanus\OneDrive\Desktop\Мирошниченко (Visual Studio)\ind_3\ind_3\bin\Debug\net8.0-windows\ind_3.deps.json
+C:\Users\tanus\OneDrive\Desktop\Мирошниченко (Visual Studio)\ind_3\ind_3\bin\Debug\net8.0-windows\ind_3.runtimeconfig.json
+C:\Users\tanus\OneDrive\Desktop\Мирошниченко (Visual Studio)\ind_3\ind_3\bin\Debug\net8.0-windows\ind_3.dll
+C:\Users\tanus\OneDrive\Desktop\Мирошниченко (Visual Studio)\ind_3\ind_3\bin\Debug\net8.0-windows\ind_3.pdb
+C:\Users\tanus\OneDrive\Desktop\Мирошниченко (Visual Studio)\ind_3\ind_3\obj\Debug\net8.0-windows\ind_3.dll
+C:\Users\tanus\OneDrive\Desktop\Мирошниченко (Visual Studio)\ind_3\ind_3\obj\Debug\net8.0-windows\refint\ind_3.dll
+C:\Users\tanus\OneDrive\Desktop\Мирошниченко (Visual Studio)\ind_3\ind_3\obj\Debug\net8.0-windows\ind_3.pdb
+C:\Users\tanus\OneDrive\Desktop\Мирошниченко (Visual Studio)\ind_3\ind_3\obj\Debug\net8.0-windows\ind_3.genruntimeconfig.cache
+C:\Users\tanus\OneDrive\Desktop\Мирошниченко (Visual Studio)\ind_3\ind_3\obj\Debug\net8.0-windows\ref\ind_3.dll
